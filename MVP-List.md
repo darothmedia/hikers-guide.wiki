@@ -4,5 +4,5 @@ MVP List
 + Parks
 + Reviews / Ratings
 + Search Trails
-+ BONUS: Directions
-+ BONUS: Add favorites
++ **BONUS:** Directions
++ **BONUS:** Favorites / Lists
