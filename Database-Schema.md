@@ -28,8 +28,8 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
-+ `park_id` references `parks`
 + index on `park_id`
++ `park_id` references `parks`
 
 ## `parks`
 | column name       | data type | details                       |
@@ -55,7 +55,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ `trail_id` references `trails`
 + index on `author_id`
 + index on `trail_id`
++ `author_id` references `users`
++ `trail_id` references `trails`
