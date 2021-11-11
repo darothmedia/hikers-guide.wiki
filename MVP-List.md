@@ -1,5 +1,6 @@
 MVP List
 
++ User Auth
 + Trails
 + Parks
 + Reviews / Ratings
