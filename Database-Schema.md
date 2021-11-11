@@ -47,6 +47,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
+| `rating`             | integer    | not null                       |
 | `activity_type`      | string    | not null                       |
 | `activity_date`      | datetime  | not null                       |
 | `trail_conditions`   | string    | not null                       |
