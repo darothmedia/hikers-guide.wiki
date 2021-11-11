@@ -21,9 +21,9 @@
 | `id`              | integer   | not null, primary key         |
 | `name`            | string    | not null, indexed, unique     |
 | `difficulty`      | string    | not null                      |
-| `park_id`         | integer   | not null, indexed, foreign key|
 | `trail_conditions`| string    | not null                      |
 | `activity_type`   | string    | not null                      |
+| `park_id`         | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
