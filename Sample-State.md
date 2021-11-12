@@ -6,8 +6,8 @@
         id: 1,
         name: "Wildcat Peak Trail",
         difficulty: "Moderate",
-        trail_conditions: ["Muddy", "Rocky"]
-        activity_type: ["Hiking", "Running", "Views", "Kid-friendly", "No dogs"]
+        trail_conditions: ["Muddy", "Rocky"],
+        activity_type: ["Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
         parkId: 21
       },
       2: {
