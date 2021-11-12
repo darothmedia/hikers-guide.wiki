@@ -1,5 +1,3 @@
-MVP List
-
 ### 1. Hosting on Heroku
 ### 2. User Auth: Account Creation, Login, Guest/Demo Login (2 days)
   + Users can sign up, sign in, log out
@@ -21,7 +19,7 @@ MVP List
 
 ### 6. Search Trails (1 day)
   + Users can search for trails & parks
-  
+
 ### 7. Production READme (0.5 days)
 
 + **BONUS:** Directions
