@@ -22,5 +22,7 @@
 
 ### 7. Production READme (0.5 days)
 
+---
+
 ### BONUS: Directions
 ### BONUS: Favorites / Lists
