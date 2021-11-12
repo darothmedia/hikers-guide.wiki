@@ -6,7 +6,7 @@
 
 ### 3. Trails (2 days)
   + Users can view detailed views for a given trail
-  + Users can view previous reviews of a given trail
+  + Users can view a map of the given trail
 
 ### 4. Parks (2 days)
   + Users can view a park overview page for each park
