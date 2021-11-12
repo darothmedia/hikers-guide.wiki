@@ -26,7 +26,6 @@
 | `length`          | float     | not null                      |
 | `elevation_gain`  | integer   | not null                      |
 | `route_type`      | string    | not null                      |
-| `tags`            | string    |                               |
 | `map_lattitude`   | float     |                               |
 | `map_longitude`   | float     |                               |
 | `park_id`         | integer   | not null, indexed, foreign key|
@@ -41,13 +40,14 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `name`            | integer   | not null, indexed, unique     |
+| `name`            | string    | not null, indexed, unique     |
 | `acreage`         | integer   | not null                      |
 | `hours`           | text      |                               |
 | `description`     | text      |                               |
 | `contact`         | integer   |                               |
-| `tags`            | string    |                               |
-| `links`           | string    |                               |
+| `fb_link`         | string    |                               |
+| `twitter_link`    | string    |                               |
+| `web_link`        | string    |                               |
 | `map_lattitude`   | float     |                               |
 | `map_longitude`   | float     |                               |
 | `state`           | string    | not null                      |
@@ -62,8 +62,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
 | `rating`             | integer   | not null                       |
-| `tags`               | string    |                                |
-| `activity_date`      | datetime  | not null                       |
+| `activity_date`      | date      | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `trail_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -73,3 +72,35 @@
 + index on `trail_id`
 + `author_id` references `users`
 + `trail_id` references `trails`
+
+## `tags`
+| column name       | data type | details                       |
+|:------------------|:---------:|:------------------------------|
+| `id`              | integer   | not null, primary key         |
+| `body`            | string    | not null, indexed, unique     |
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
+
++ index on `body, unique: true`
+
+## `trail_tags`
+| column name       | data type | details                       |
+|:------------------|:---------:|:------------------------------|
+| `id`              | integer   | not null, primary key         |
+| `tag_id`          | integer   | not null, indexed, foreign key|
+| `trail_id`        | integer   | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
+
++ joins table for trails, tags
+
+## `park_tags`
+| column name       | data type | details                       |
+|:------------------|:---------:|:------------------------------|
+| `id`              | integer   | not null, primary key         |
+| `trail_id`        | integer   | not null, indexed, foreign key|
+| `park_id`         | integer   | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
+
++ joins table for parks, tags

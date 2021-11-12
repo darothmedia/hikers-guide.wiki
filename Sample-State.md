@@ -11,7 +11,6 @@
         length: 3.2,
         elevation_gain: 672,
         route_type: "Loop",
-        tags: ["Muddy", "Rocky", "Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
         map_lattitude: 37.90486,
         map_longitude: -122.24505,
         parkId: 21
@@ -25,7 +24,6 @@
         length: 4.0,
         elevation_gain: 452,
         route_type: "Out & back",
-        tags: ["Muddy", "Rocky", "Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
         map_lattitude: 37.90486,
         map_longitude: -122.24505,
         parkId: 21
@@ -33,15 +31,14 @@
       3: {
         id: 3,
         name: "Glacier Point to Half Dome",
-        overview:"Wildcat Peak Trail via Laurel Canyon and Sylvan Trail is a 3.2 mile heavily trafficked loop trail located near Berkeley, California that features beautiful wild flowers and is rated as moderate. The trail is primarily used for hiking, running, and nature trips and is accessible year-round.",
-        description:"This scenic loop takes you from the Tilden Park Environmental Education Center to the summit of Wildcat Peak via the Jewel Lake, Sylvan, Peak and Laurel Canyon trails. Terrific views of the Bay Area and a variety of plants and birds keep this route interesting throughout. This route may be very muddy in wet weather.",
-        difficulty: "Moderate",
+        overview:"Glacier Point to Half Dome is a 20.3 mile heavily trafficked out and back trail located near Yosemite Valley, California that features a waterfall and is only recommended for very experienced adventurers. The trail is primarily used for hiking and is best used from June until September.",
+        description:"Enjoy gorgeous views of Half Dome from Glacier Point before you begin your hike. Soak in the views as you descend from Glacier Point toward Illilouette Falls. Wear sunscreen, as this section of trail is quite exposed. A couple of miles of elevation loss take you over the top of the falls, a great place to filter water or cool off. Continuing onward, the next few miles contain some elevation gains and losses, with plenty of tree cover for shade and breaks. Enjoy continual peeks at Half Dome and the valley floor along this stretch of trail. Approximately 6 miles in, you will approach Nevada Falls, a popular destination which many hike to via 4 mile trail. There is plenty of space at the top of the falls for a lunch or snack break, as well as photo ops before you continue your journey to Half Dome. Pit toilets are also located just past the falls as you continue toward Half Dome. The trail is easy to moderate at this point, as you approach Little Yosemite Valley Backpackers Camp and branch off toward Half Dome. Signs are well marked and easy to follow in this area. Another couple of miles bring you to the approach of Half Dome, where you will begin your +2 mile ascent with permit in hand.",
+        difficulty: "Hard",
         length: 3.2,
         elevation_gain: 672,
         route_type: "Loop",
-        tags: ["Muddy", "Rocky", "Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
-        map_lattitude: 37.90486,
-        map_longitude: -122.24505,
+        map_lattitude: 37.72736,
+        map_longitude: -119.57502,
         parkID: 37
       }
     },
@@ -49,13 +46,93 @@
       21: {
         id: 21,
         name: "Tilden Regional Park",
+        acreage: 2079,
+        hours: "Monday 5:00 am - 10:00 pm | Tuesday 5:00 am - 10:00 pm | Wednesday 5:00 am - 10:00 pm | Thursday 5:00 am - 10:00 pm |Friday 5:00 am - 10:00 pm | Saturday 5:00 am - 10:00 pm | Sunday 5:00 am - 10:00 pm",
+        description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge.",
+        web_link: 'http://www.ebparks.org/parks/tilden.htm',
+        map_lattitude: 37.90486,
+        map_longitude: -122.24505,
         state: "California"
       },
       37: {
         id: 37,
         name: "Yosemite National Park",
+        acreage: 759620,
+        hours: 'Monday: All day | Tuesday: All day | Wednesday: All day | Thursday: All day | Friday: All day | Saturday All day | Sunday All day',
+        description: "",
+        contact: 2093720200,
+        fb_link: 'https://www.facebook.com/YosemiteNPS',
+        twitter_link: 'https://twitter.com/YosemiteNPS',
+        web_link: 'https://www.nps.gov/yose/index.htm',
+        map_lattitude: 37.72736,
+        map_longitude: -119.57502,
         state: "California"
+      }
+    },
+    reviews: {
+      345: {
+        id: 345,
+        body: "Lovely green grass after the rains, 360 degree views.",
+        rating: 5,
+        activity_date: 2021-11-06,
+        author_id: 17989,
+        trail_id: 1
+      },
+       9876: {
+        id: 9876,
+        body: "bit rocky and strangely muddy but great view",
+        rating: 4,
+        activity_date: 2021-08-22,
+        author_id: 569,
+        trail_id: 2
+      }
+    },
+    tags: {
+      1: {
+        id: 1,
+        body: "Muddy"
+      },
+      2: {
+        id: 2,
+        body: "Hiking"
+      }, 
+      3: {
+        id: 3,
+        body: "Running"
+      },
+      4: {
+        id: 4,
+        body: "Wildlife"
+      }  
+    },
+    trail_tags: {
+      1: {
+        id: 1,
+        tag_id: 3,
+        trail_id: 1
+      },
+      2: {
+        id: 2,
+        tag_id: 4,
+        trail_id: 1
+      }
+    },
+    park_tags: {
+      1: {
+        id: 1,
+        tag_id: 3,
+        park_id: 21
+      },
+      2: {
+        id: 2,
+        tag_id: 4,
+        park_id: 37
       }
     }
   }
 }
+
+        tags: ["Muddy", "Rocky", "Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
+
+
+          tags: ["Hiking", "Forest", "River", "Views", "Wildlife", "No dogs"],
