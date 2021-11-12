@@ -131,8 +131,3 @@
     }
   }
 }
-
-        tags: ["Muddy", "Rocky", "Hiking", "Running", "Views", "Kid-friendly", "No dogs"],
-
-
-          tags: ["Hiking", "Forest", "River", "Views", "Wildlife", "No dogs"],
