@@ -1,5 +1,7 @@
 MVP List
 
++ Hosting on Heroku
++ Production READme
 + User Auth
 + Trails
 + Parks
