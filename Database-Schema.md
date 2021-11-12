@@ -20,9 +20,15 @@
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
 | `name`            | string    | not null, indexed, unique     |
+| `overview`        | text      | not null                      |
+| `description`     | text      |                               |
 | `difficulty`      | string    | not null                      |
-| `trail_conditions`| string    | not null                      |
-| `activity_type`   | string    | not null                      |
+| `length`          | float     | not null                      |
+| `elevation_gain`  | integer   | not null                      |
+| `route_type`      | string    | not null                      |
+| `tags`            | string    |                               |
+| `map_lattitude`   | integer   |                               |
+| `map_longitude`   | integer   |                               |
 | `park_id`         | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
@@ -35,7 +41,15 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `name`            | string    | not null, indexed, unique     |
+| `name`            | integer   | not null, indexed, unique     |
+| `acreage`         | integer   | not null                      |
+| `hours`           | text      |                               |
+| `description`     | text      |                               |
+| `contact`         | integer   |                               |
+| `tags`            | string    |                               |
+| `links`           | string    |                               |
+| `map_lattitude`   | integer   |                               |
+| `map_longitude`   | integer   |                               |
 | `state`           | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
@@ -48,9 +62,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
 | `rating`             | integer   | not null                       |
-| `activity_type`      | string    | not null                       |
+| `tags`               | string    |                                |
 | `activity_date`      | datetime  | not null                       |
-| `trail_conditions`   | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `trail_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
