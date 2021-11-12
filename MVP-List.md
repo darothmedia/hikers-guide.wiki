@@ -1,4 +1,4 @@
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (0.5 days)
 ### 2. User Auth: Account Creation, Login, Guest/Demo Login (2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
