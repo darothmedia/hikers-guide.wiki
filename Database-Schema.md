@@ -27,8 +27,8 @@
 | `elevation_gain`  | integer   | not null                      |
 | `route_type`      | string    | not null                      |
 | `tags`            | string    |                               |
-| `map_lattitude`   | integer   |                               |
-| `map_longitude`   | integer   |                               |
+| `map_lattitude`   | float     |                               |
+| `map_longitude`   | float     |                               |
 | `park_id`         | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
@@ -48,8 +48,8 @@
 | `contact`         | integer   |                               |
 | `tags`            | string    |                               |
 | `links`           | string    |                               |
-| `map_lattitude`   | integer   |                               |
-| `map_longitude`   | integer   |                               |
+| `map_lattitude`   | float     |                               |
+| `map_longitude`   | float     |                               |
 | `state`           | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
