@@ -59,7 +59,7 @@
         name: "Yosemite National Park",
         acreage: 759620,
         hours: 'Monday: All day | Tuesday: All day | Wednesday: All day | Thursday: All day | Friday: All day | Saturday All day | Sunday All day',
-        description: "",
+        description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona. Yosemite has so much to see including the sequoias, the flower filed meadows and valleys left behind from the glaciers, the highest waterfall in the United States, and the spectacular Half Dome and El Capitan.",
         contact: 2093720200,
         fb_link: 'https://www.facebook.com/YosemiteNPS',
         twitter_link: 'https://twitter.com/YosemiteNPS',
