@@ -36,7 +36,7 @@
         difficulty: "Hard",
         length: 3.2,
         elevation_gain: 672,
-        route_type: "Loop",
+        route_type: "Out & back",
         map_lattitude: 37.72736,
         map_longitude: -119.57502,
         parkID: 37
