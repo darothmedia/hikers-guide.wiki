@@ -129,5 +129,14 @@
         park_id: 37
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false,
+    mapModal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    reviewForm: ["Review body cannot be blank"],
+  },
+  session: { currentUserId: 387 }
 }
