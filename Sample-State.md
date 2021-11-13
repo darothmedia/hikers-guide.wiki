@@ -105,7 +105,7 @@
         body: "Wildlife"
       }  
     },
-    trail_tags: {
+    trailTags: {
       1: {
         id: 1,
         tagId: 3,
@@ -117,7 +117,7 @@
         trailId: 1
       }
     },
-    park_tags: {
+    parkTags: {
       1: {
         id: 1,
         tagId: 3,
