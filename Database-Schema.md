@@ -93,7 +93,7 @@
 | `updated_at`      | datetime  | not null                      |
 
 + joins table for `trails`, `tags`
-+ `trail_id` references `trails
++ `trail_id` references `trails`
 + `tag_id` references `tags`
 
 ## `park_tags`
@@ -106,5 +106,5 @@
 | `updated_at`      | datetime  | not null                      |
 
 + joins table for `parks`, `tags`
-+ `park_id` references `parks
++ `park_id` references `parks`
 + `tag_id` references `tags`
