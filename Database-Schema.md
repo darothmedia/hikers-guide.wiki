@@ -26,7 +26,7 @@
 | `length`          | float     | not null                      |
 | `elevation_gain`  | integer   | not null                      |
 | `route_type`      | string    | not null                      |
-| `map_lattitude`   | float     |                               |
+| `map_latitude`   | float     |                               |
 | `map_longitude`   | float     |                               |
 | `park_id`         | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
@@ -48,7 +48,7 @@
 | `fb_link`         | string    |                               |
 | `twitter_link`    | string    |                               |
 | `web_link`        | string    |                               |
-| `map_lattitude`   | float     |                               |
+| `map_latitude`   | float     |                               |
 | `map_longitude`   | float     |                               |
 | `state`           | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
@@ -92,7 +92,9 @@
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-+ joins table for trails, tags
++ joins table for `trails`, `tags`
++ `trail_id` references `trails
++ `tag_id` references `tags`
 
 ## `park_tags`
 | column name       | data type | details                       |
@@ -103,4 +105,6 @@
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-+ joins table for parks, tags
++ joins table for `parks`, `tags`
++ `park_id` references `parks
++ `tag_id` references `tags`
