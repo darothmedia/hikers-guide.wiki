@@ -1,8 +1,10 @@
 Welcome to the hikers-guide wiki!
 
-#HikersGuide Proposal
+HikersGuide is a clone of AllTrails where users will be able to log in, write/edit/delete reviews of a trail, and view park / trail detail pages with helpful info and a list of trails / reviews.
 
 [HikersGuide Heroku]()
+
+# HikersGuide Design Documents
 
 + [MVP List](https://github.com/darothmedia/hikers-guide/wiki/MVP-List)
 + [Database Schema](https://github.com/darothmedia/hikers-guide/wiki/Database-Schema)
