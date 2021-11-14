@@ -1,1 +1,23 @@
-Frontend Routes and Components
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/parks/:id`
+  + `ParkDetailView`
+  + `ParkTrailIndex`
+    + `ParkTrailIndexItem`
++ `/trails/:id`
+  + `TrailDetailView`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
++ `/trails/:id/reviews/new`
+  + `ReviewForm`
++ `/trails/:id/reviews/:id/edit`
+  + `ReviewForm`
