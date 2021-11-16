@@ -23,6 +23,6 @@
 + `GET /api/parks/:id` - returns a specific park
 
 ### `reviews`
-+ `POST /api/trails/:id/reviews` - creates a review
-+ `PATCH /api/trails/:id/reviews/:id` - edit a review
-+ `DELETE /api/trails/:id/reviews/:id` - remove a review
++ `POST /api/reviews` - creates a review
++ `PATCH /api/reviews/:id` - edit a review
++ `DELETE /api/reviews/:id` - remove a review
