@@ -15,11 +15,11 @@
 + `DELETE /api/session` - log out
 
 ### `parks`
-+ `GET /api/parks` - returns a list of parks (filtered by `data`/`params`)
++ `GET /api/parks` - returns a list of parks (filtered by search: `data`/`params`)
 + `GET /api/parks/:id` - returns a specific park
 
 ### `trails`
-+ `GET /api/trails` - returns a list of trails (filtered by `data`/`params`)
++ `GET /api/trails` - returns a list of trails (filtered by search: `data`/`params`)
 + `GET /api/trails/:id` - returns a specific trail
 
 ### `reviews`
