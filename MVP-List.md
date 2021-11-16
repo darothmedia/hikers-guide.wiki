@@ -17,8 +17,8 @@
   + Users can view a list of reviews for each trail
   + Logged in users can edit existing reviews
 
-### 6. Search Trails (1 day)
-  + Users can search for trails & parks
+### 6. Search Trails & Parks (1 day)
+  + Users can search for trails & parks in the main page search bar
 
 ### 7. Production READme (0.5 days)
 
