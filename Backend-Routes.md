@@ -24,8 +24,6 @@
 + `GET /api/parks/:id/trails` - returns a list of trails for a given park
 
 ### `reviews`
-+ `GET /api/trails/:id/reveiws` - returns reviews for a given trail
-+ `GET /api/users/:id/reviews` - returns reviews by a given user
 + `POST /api/trails/:id/reviews` - creates a review
 + `PATCH /api/trails/:id/reviews/:id` - edit a review
 + `DELETE /api/trails/:id/reviews/:id` - remove a review
