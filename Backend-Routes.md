@@ -14,13 +14,13 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `trails`
-+ `GET /api/trails` - returns a list of trails (filtered by `data`/`params`)
-+ `GET /api/trails/:id` - returns a specific trail
-
 ### `parks`
 + `GET /api/parks` - returns a list of parks (filtered by `data`/`params`)
 + `GET /api/parks/:id` - returns a specific park
+
+### `trails`
++ `GET /api/trails` - returns a list of trails (filtered by `data`/`params`)
++ `GET /api/trails/:id` - returns a specific trail
 
 ### `reviews`
 + `POST /api/trails/:id/reviews` - creates a review
