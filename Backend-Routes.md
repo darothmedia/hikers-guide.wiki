@@ -21,7 +21,6 @@
 ### `parks`
 + `GET /api/parks` - returns a list of parks (filtered by `data`/`params`)
 + `GET /api/parks/:id` - returns a specific park
-+ `GET /api/parks/:id/trails` - returns a list of trails for a given park
 
 ### `reviews`
 + `POST /api/trails/:id/reviews` - creates a review
