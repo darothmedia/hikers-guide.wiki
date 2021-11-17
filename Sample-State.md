@@ -9,10 +9,10 @@
         description:"This scenic loop takes you from the Tilden Park Environmental Education Center to the summit of Wildcat Peak via the Jewel Lake, Sylvan, Peak and Laurel Canyon trails. Terrific views of the Bay Area and a variety of plants and birds keep this route interesting throughout. This route may be very muddy in wet weather.",
         difficulty: "Moderate",
         length: 3.2,
-        elevationGain: 672,
+        elevation: 672,
         routeType: "Loop",
-        lat: 37.90486,
-        long: -122.24505,
+        latitude: 37.90486,
+        longitude: -122.24505,
         parkId: 21
       },
       2: {
@@ -22,10 +22,10 @@
         description:"4.6 mi round trip on paved trail. Beautiful views of whole Bay Area. Good for biking or hiking. Went off pavement at Peace Park sign, about 1/4 mile to stone circle with fabulous views of Bay and Mt Diablo. Room to sit and enjoy early lunch or snack. This was out and back. One can continue on the Nimitz for a longer walk for many miles. Lot can fill up but there is additional parking along the road for a few cars. Suitable any time of the year.",
         difficulty: "Moderate",
         length: 4.0,
-        elevationGain: 452,
+        elevation: 452,
         routeType: "Out & back",
-        lat: 37.90486,
-        long: -122.24505,
+        latitude: 37.90486,
+        longitude: -122.24505,
         parkId: 21
       },
       3: {
@@ -35,10 +35,10 @@
         description:"Enjoy gorgeous views of Half Dome from Glacier Point before you begin your hike. Soak in the views as you descend from Glacier Point toward Illilouette Falls. Wear sunscreen, as this section of trail is quite exposed. A couple of miles of elevation loss take you over the top of the falls, a great place to filter water or cool off. Continuing onward, the next few miles contain some elevation gains and losses, with plenty of tree cover for shade and breaks. Enjoy continual peeks at Half Dome and the valley floor along this stretch of trail. Approximately 6 miles in, you will approach Nevada Falls, a popular destination which many hike to via 4 mile trail. There is plenty of space at the top of the falls for a lunch or snack break, as well as photo ops before you continue your journey to Half Dome. Pit toilets are also located just past the falls as you continue toward Half Dome. The trail is easy to moderate at this point, as you approach Little Yosemite Valley Backpackers Camp and branch off toward Half Dome. Signs are well marked and easy to follow in this area. Another couple of miles bring you to the approach of Half Dome, where you will begin your +2 mile ascent with permit in hand.",
         difficulty: "Hard",
         length: 3.2,
-        elevationGain: 672,
+        elevation: 672,
         routeType: "Out & back",
-        lat: 37.72736,
-        long: -119.57502,
+        latitude: 37.72736,
+        longitude: -119.57502,
         parkID: 37
       }
     },
@@ -50,8 +50,8 @@
         hours: "Monday 5:00 am - 10:00 pm | Tuesday 5:00 am - 10:00 pm | Wednesday 5:00 am - 10:00 pm | Thursday 5:00 am - 10:00 pm |Friday 5:00 am - 10:00 pm | Saturday 5:00 am - 10:00 pm | Sunday 5:00 am - 10:00 pm",
         description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge.",
         webLink: 'http://www.ebparks.org/parks/tilden.htm',
-        lat: 37.90486,
-        long: -122.24505,
+        latitude: 37.90486,
+        longitude: -122.24505,
         state: "California"
       },
       37: {
@@ -64,8 +64,8 @@
         fbLink: 'https://www.facebook.com/YosemiteNPS',
         twitterLink: 'https://twitter.com/YosemiteNPS',
         webLink: 'https://www.nps.gov/yose/index.htm',
-        lat: 37.72736,
-        long: -119.57502,
+        latitude: 37.72736,
+        longitude: -119.57502,
         state: "California"
       }
     },
