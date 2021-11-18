@@ -26,8 +26,8 @@
 | `length`          | float     | not null                      |
 | `elevation`       | integer   | not null                      |
 | `route_type`      | string    | not null                      |
-| `latitude`        | float     |                               |
-| `longitude`       | float     |                               |
+| `lat`             | float     |                               |
+| `lng`             | float     |                               |
 | `park_id`         | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
@@ -48,8 +48,8 @@
 | `fb_link`         | string    |                               |
 | `twitter_link`    | string    |                               |
 | `web_link`        | string    |                               |
-| `latitude`        | float     |                               |
-| `longitude`            | float     |                               |
+| `lat`             | float     |                               |
+| `lng`             | float     |                               |
 | `state`           | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |

@@ -11,8 +11,8 @@
         length: 3.2,
         elevation: 672,
         routeType: "Loop",
-        latitude: 37.90486,
-        longitude: -122.24505,
+        lat: 37.90486,
+        lng: -122.24505,
         parkId: 21
       },
       2: {
@@ -24,8 +24,8 @@
         length: 4.0,
         elevation: 452,
         routeType: "Out & back",
-        latitude: 37.90486,
-        longitude: -122.24505,
+        lat: 37.90486,
+        lng: -122.24505,
         parkId: 21
       },
       3: {
@@ -37,8 +37,8 @@
         length: 3.2,
         elevation: 672,
         routeType: "Out & back",
-        latitude: 37.72736,
-        longitude: -119.57502,
+        lat: 37.72736,
+        lng: -119.57502,
         parkID: 37
       }
     },
@@ -50,8 +50,8 @@
         hours: "Monday 5:00 am - 10:00 pm | Tuesday 5:00 am - 10:00 pm | Wednesday 5:00 am - 10:00 pm | Thursday 5:00 am - 10:00 pm |Friday 5:00 am - 10:00 pm | Saturday 5:00 am - 10:00 pm | Sunday 5:00 am - 10:00 pm",
         description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge.",
         webLink: 'http://www.ebparks.org/parks/tilden.htm',
-        latitude: 37.90486,
-        longitude: -122.24505,
+        lat: 37.90486,
+        lng: -122.24505,
         state: "California"
       },
       37: {
@@ -64,8 +64,8 @@
         fbLink: 'https://www.facebook.com/YosemiteNPS',
         twitterLink: 'https://twitter.com/YosemiteNPS',
         webLink: 'https://www.nps.gov/yose/index.htm',
-        latitude: 37.72736,
-        longitude: -119.57502,
+        lat: 37.72736,
+        lng: -119.57502,
         state: "California"
       }
     },
