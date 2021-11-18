@@ -60,9 +60,9 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `rating`             | integer   | not null                       |
-| `activity_date`      | date      | not null                       |
+| `actdate`            | date      | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `trail_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
